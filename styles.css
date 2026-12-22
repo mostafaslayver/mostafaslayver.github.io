@@ -155,7 +155,8 @@ h2{font-size:.78rem;font-family:var(--mono);letter-spacing:.16em;text-transform:
 }
 
 /* Arabic / RTL */
-html[lang="ar"]{font-family:var(--sans-ar)}
+html[lang="ar"],
+html[lang="ar"] body{font-family:var(--sans-ar)}
 [dir="rtl"] h1{letter-spacing:0;line-height:1.28}
 [dir="rtl"] .film h3{letter-spacing:0;line-height:1.45}
 [dir="rtl"] .brand-name{letter-spacing:0}
